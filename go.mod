@@ -1,6 +1,6 @@
 module github.com/cosmos/gaia/v9
 
-go 1.18
+go 1.26.0
 
 require (
 	github.com/cosmos/cosmos-sdk v0.45.11
@@ -269,7 +269,7 @@ require (
 	golang.org/x/mod v0.6.0 // indirect
 	golang.org/x/net v0.1.0 // indirect
 	golang.org/x/sync v0.1.0 // indirect
-	golang.org/x/sys v0.1.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/term v0.1.0 // indirect
 	golang.org/x/text v0.4.0 // indirect
 	golang.org/x/tools v0.2.0 // indirect
